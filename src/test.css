@@ -1,0 +1,10 @@
+.test-container {
+  background-color: lightgreen;
+  padding: 20px;
+  text-align: center;
+}
+
+.test-heading {
+  font-size: 2rem;
+  color: darkblue;
+}
